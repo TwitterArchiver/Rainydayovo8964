@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1853286001197879296",
+    "conversation_id": "2113928544300798218",
+    "created_at": "2026-10-24T17:41:48.000Z",
+    "display_text_range": [
+      15,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T18:41:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114049734319223227"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1231624587861012480",
+          "start": 0,
+          "username": "bushixiaoyuuu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114049734319223227",
+    "in_reply_to_user_id": "1231624587861012480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114044935582392809",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bushixiaoyuuu 反正对我来说都是擦边所以都一样"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1853286001197879296",
+        "conversation_id": "2113928544300798218",
+        "created_at": "2026-10-24T17:41:48.000Z",
+        "display_text_range": [
+          15,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T18:41:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114049734319223227"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1231624587861012480",
+              "start": 0,
+              "username": "bushixiaoyuuu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114049734319223227",
+        "in_reply_to_user_id": "1231624587861012480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114044935582392809",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bushixiaoyuuu 反正对我来说都是擦边所以都一样"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1231624587861012480",
+        "conversation_id": "2113928544300798218",
+        "created_at": "2026-10-24T17:22:44.000Z",
+        "display_text_range": [
+          17,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T18:22:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114044935582392809"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1853286001197879296",
+              "start": 0,
+              "username": "Rainydayovo8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114044935582392809",
+        "in_reply_to_user_id": "1853286001197879296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 47,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113928544300798218",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rainydayovo8964 这也不算分高低贵贱吧……少萝幼态他可能感觉罪恶感比较强🤣"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T04:00:02.000Z",
+        "description": "爱打游戏的眼镜死宅妹",
+        "id": "1853286001197879296",
+        "is_identity_verified": false,
+        "location": "不线下 不接广   ",
+        "most_recent_tweet_id": "2114049734319223227",
+        "name": "我梦见你你梦见我",
+        "pinned_tweet_id": "2070166791368916997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853286001197879296/1779850606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080216994247536640/H7LbTFll_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41410,
+          "following_count": 244,
+          "like_count": 3486,
+          "listed_count": 142,
+          "media_count": 487,
+          "tweet_count": 6795
+        },
+        "url": "",
+        "username": "Rainydayovo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-23T16:59:27.000Z",
+        "description": "小鱼游",
+        "id": "1231624587861012480",
+        "is_identity_verified": false,
+        "location": "炼狱小镇墓地门口",
+        "most_recent_tweet_id": "2114044935582392809",
+        "name": "WuW",
+        "pinned_tweet_id": "2096619968309940372",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1231624587861012480/1766086761",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109942649717440512/Q9bAJptD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3272,
+          "following_count": 143,
+          "like_count": 4797,
+          "listed_count": 3,
+          "media_count": 453,
+          "tweet_count": 4857
+        },
+        "url": "",
+        "username": "bushixiaoyuuu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

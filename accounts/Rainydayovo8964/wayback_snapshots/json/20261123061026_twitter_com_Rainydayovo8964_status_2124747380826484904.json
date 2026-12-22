@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1853286001197879296",
+    "conversation_id": "2124707480332861816",
+    "created_at": "2026-11-23T06:10:26.000Z",
+    "display_text_range": [
+      14,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T07:10:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124747380826484904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1471341584767537152",
+          "start": 0,
+          "username": "XIONGBOBOo3o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124747380826484904",
+    "in_reply_to_user_id": "1471341584767537152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124742641191735734",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XIONGBOBOo3o 我有平板。感觉换了家里两个大板玩不过来 而且我特别恋旧 我有两个我也不会出掉一个的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1853286001197879296",
+        "conversation_id": "2124707480332861816",
+        "created_at": "2026-11-23T06:10:26.000Z",
+        "display_text_range": [
+          14,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:10:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124747380826484904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1471341584767537152",
+              "start": 0,
+              "username": "XIONGBOBOo3o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124747380826484904",
+        "in_reply_to_user_id": "1471341584767537152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124742641191735734",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XIONGBOBOo3o 我有平板。感觉换了家里两个大板玩不过来 而且我特别恋旧 我有两个我也不会出掉一个的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1471341584767537152",
+        "conversation_id": "2124707480332861816",
+        "created_at": "2026-11-23T05:51:36.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T06:51:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124742641191735734"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1853286001197879296",
+              "start": 0,
+              "username": "Rainydayovo8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124742641191735734",
+        "in_reply_to_user_id": "1853286001197879296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124707480332861816",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rainydayovo8964 为何不购入一个打游戏专用的小平板"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T04:00:02.000Z",
+        "description": "爱打游戏的眼镜死宅妹",
+        "id": "1853286001197879296",
+        "is_identity_verified": false,
+        "location": "不线下 不接广   ",
+        "most_recent_tweet_id": "2124747380826484904",
+        "name": "我梦见你你梦见我",
+        "pinned_tweet_id": "2070166791368916997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853286001197879296/1779850606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080216994247536640/H7LbTFll_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41527,
+          "following_count": 217,
+          "like_count": 3579,
+          "listed_count": 143,
+          "media_count": 492,
+          "tweet_count": 6867
+        },
+        "url": "",
+        "username": "Rainydayovo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-16T04:49:25.000Z",
+        "description": "浏览量多一次领导阳寿折一年",
+        "id": "1471341584767537152",
+        "is_identity_verified": false,
+        "location": "杭州",
+        "most_recent_tweet_id": "2124743098396033419",
+        "name": "我铠他超你跟我走啥事没有",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1471341584767537152/1640101746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123117525491908608/vlSsDzsV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1990,
+          "following_count": 312,
+          "like_count": 416,
+          "listed_count": 1,
+          "media_count": 154,
+          "tweet_count": 418
+        },
+        "url": "",
+        "username": "XIONGBOBOo3o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

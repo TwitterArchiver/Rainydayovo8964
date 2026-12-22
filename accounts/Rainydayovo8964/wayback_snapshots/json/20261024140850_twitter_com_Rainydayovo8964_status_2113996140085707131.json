@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1853286001197879296",
+    "conversation_id": "2113961883778810161",
+    "created_at": "2026-10-24T14:08:50.000Z",
+    "display_text_range": [
+      8,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T15:08:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113996140085707131"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1782045617084334080",
+          "start": 0,
+          "username": "QuQ168"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113996140085707131",
+    "in_reply_to_user_id": "1782045617084334080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113961883778810161",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@QuQ168 好不值啊。。真的在撕钱。但我觉得那种能够重复捏的还可以！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 532,
+        "media_key": "3_2113961876766031873",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZNIG1bgAE-H5v.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1853286001197879296",
+        "conversation_id": "2113961883778810161",
+        "created_at": "2026-10-24T14:08:50.000Z",
+        "display_text_range": [
+          8,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T15:08:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113996140085707131"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1782045617084334080",
+              "start": 0,
+              "username": "QuQ168"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113996140085707131",
+        "in_reply_to_user_id": "1782045617084334080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113961883778810161",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@QuQ168 好不值啊。。真的在撕钱。但我觉得那种能够重复捏的还可以！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113961876766031873"
+          ]
+        },
+        "author_id": "1782045617084334080",
+        "conversation_id": "2113961883778810161",
+        "created_at": "2026-10-24T11:52:43.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T12:52:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113961883778810161"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1AFmJZGnnX",
+              "end": 38,
+              "expanded_url": "https://x.com/QuQ168/status/2113961883778810161/photo/1",
+              "media_key": "3_2113961876766031873",
+              "start": 15,
+              "url": "https://t.co/1AFmJZGnnX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113961883778810161",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113961876766031873"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3144,
+          "like_count": 76,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我不玩捏捏原因banana： https://t.co/1AFmJZGnnX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T04:00:02.000Z",
+        "description": "爱打游戏的眼镜死宅妹",
+        "id": "1853286001197879296",
+        "is_identity_verified": false,
+        "location": "不线下 不接广   ",
+        "most_recent_tweet_id": "2113996140085707131",
+        "name": "我梦见你你梦见我",
+        "pinned_tweet_id": "2070166791368916997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853286001197879296/1779850606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080216994247536640/H7LbTFll_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41407,
+          "following_count": 244,
+          "like_count": 3479,
+          "listed_count": 142,
+          "media_count": 487,
+          "tweet_count": 6784
+        },
+        "url": "",
+        "username": "Rainydayovo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-21T13:59:00.000Z",
+        "description": "大号：@XiaoMiDaWang77",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 3,
+                "username": "XiaoMiDaWang77"
+              }
+            ]
+          }
+        },
+        "id": "1782045617084334080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113992175830851892",
+        "name": "米粒2.0",
+        "pinned_tweet_id": "2109669670118985864",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782045617084334080/1789827857",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108831315969912833/2mcJ2wL8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 174,
+          "following_count": 80,
+          "like_count": 998,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 515
+        },
+        "url": "",
+        "username": "QuQ168",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

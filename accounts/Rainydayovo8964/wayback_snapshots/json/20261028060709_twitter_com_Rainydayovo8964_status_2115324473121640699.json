@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2115107217397407745"
+      ],
+      "media_source_tweet_id": [
+        "2115107239404900763"
+      ]
+    },
+    "author_id": "1853286001197879296",
+    "conversation_id": "2115324473121640699",
+    "created_at": "2026-10-28T06:07:09.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T07:07:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115324473121640699"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1327417955735527424",
+          "start": 3,
+          "username": "pingandosangue"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SsbwdkKxCX",
+          "end": 43,
+          "expanded_url": "https://x.com/pingandosangue/status/2115107239404900763/video/1",
+          "media_key": "13_2115107217397407745",
+          "start": 20,
+          "url": "https://t.co/SsbwdkKxCX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115324473121640699",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2115107217397407745"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2477
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115107239404900763",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pingandosangue: https://t.co/SsbwdkKxCX"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11052,
+        "height": 540,
+        "media_key": "13_2115107217397407745",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115107217397407745/img/Hch0cCQ9eV4xygaI.jpg",
+        "public_metrics": {
+          "view_count": 32129
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115107217397407745/vid/avc1/360x270/VLsLq4t-8eQtsj7q.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115107217397407745/vid/avc1/480x360/lU6CSnnhIYnlndJ9.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115107217397407745/vid/avc1/720x540/SvZBAIjQGv2MT6V4.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115107217397407745/pl/WtynTZbSyAxrZyyf.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115107217397407745"
+          ],
+          "media_source_tweet_id": [
+            "2115107239404900763"
+          ]
+        },
+        "author_id": "1853286001197879296",
+        "conversation_id": "2115324473121640699",
+        "created_at": "2026-10-28T06:07:09.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T07:07:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115324473121640699"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1327417955735527424",
+              "start": 3,
+              "username": "pingandosangue"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SsbwdkKxCX",
+              "end": 43,
+              "expanded_url": "https://x.com/pingandosangue/status/2115107239404900763/video/1",
+              "media_key": "13_2115107217397407745",
+              "start": 20,
+              "url": "https://t.co/SsbwdkKxCX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115324473121640699",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2115107217397407745"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2477
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115107239404900763",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pingandosangue: https://t.co/SsbwdkKxCX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115107217397407745"
+          ]
+        },
+        "author_id": "1327417955735527424",
+        "conversation_id": "2115107239404900763",
+        "created_at": "2026-10-27T15:43:57.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T16:43:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115107239404900763"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SsbwdkKxCX",
+              "end": 23,
+              "expanded_url": "https://x.com/pingandosangue/status/2115107239404900763/video/1",
+              "media_key": "13_2115107217397407745",
+              "start": 0,
+              "url": "https://t.co/SsbwdkKxCX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115107239404900763",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2115107217397407745"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 760,
+          "impression_count": 95346,
+          "like_count": 8011,
+          "quote_count": 80,
+          "reply_count": 5,
+          "retweet_count": 2477
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/SsbwdkKxCX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T04:00:02.000Z",
+        "description": "爱打游戏的眼镜死宅妹",
+        "id": "1853286001197879296",
+        "is_identity_verified": false,
+        "location": "不线下 不接广   ",
+        "most_recent_tweet_id": "2115324473121640699",
+        "name": "我梦见你你梦见我",
+        "pinned_tweet_id": "2070166791368916997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853286001197879296/1779850606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080216994247536640/H7LbTFll_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41800,
+          "following_count": 248,
+          "like_count": 3524,
+          "listed_count": 142,
+          "media_count": 489,
+          "tweet_count": 6826
+        },
+        "url": "",
+        "username": "Rainydayovo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-14T01:08:10.000Z",
+        "description": "anjo em sacrifício vadia suja com vontades",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "zyo.se/maldita",
+                "end": 23,
+                "expanded_url": "https://zyo.se/maldita",
+                "start": 0,
+                "url": "https://t.co/fPfJiNXcAz"
+              }
+            ]
+          }
+        },
+        "id": "1327417955735527424",
+        "is_identity_verified": false,
+        "location": "℮",
+        "most_recent_tweet_id": "2115271999970796003",
+        "name": "bia",
+        "pinned_tweet_id": "2105418801898475662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1327417955735527424/1763348546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2019932625943560192/Wmsq8T2f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1597,
+          "following_count": 441,
+          "like_count": 77096,
+          "listed_count": 10,
+          "media_count": 5314,
+          "tweet_count": 45759
+        },
+        "url": "https://t.co/fPfJiNXcAz",
+        "username": "pingandosangue",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

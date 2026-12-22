@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1853286001197879296",
+    "conversation_id": "2118733049051680863",
+    "created_at": "2026-11-07T05:39:40.000Z",
+    "display_text_range": [
+      17,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T06:39:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118941432983793721"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1937830388434628608",
+          "start": 0,
+          "username": "Brandygg2781391"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118941432983793721",
+    "in_reply_to_user_id": "1853286001197879296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118941175533146446",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Brandygg2781391 谁敢把这句话装作打趣 估计家里关系不好的亲戚都来帮把手打人了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1853286001197879296",
+        "conversation_id": "2118733049051680863",
+        "created_at": "2026-11-07T05:39:40.000Z",
+        "display_text_range": [
+          17,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T06:39:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118941432983793721"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1937830388434628608",
+              "start": 0,
+              "username": "Brandygg2781391"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118941432983793721",
+        "in_reply_to_user_id": "1853286001197879296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118941175533146446",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Brandygg2781391 谁敢把这句话装作打趣 估计家里关系不好的亲戚都来帮把手打人了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1853286001197879296",
+        "conversation_id": "2118733049051680863",
+        "created_at": "2026-11-07T05:38:38.000Z",
+        "display_text_range": [
+          17,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T06:38:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118941175533146446"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1937830388434628608",
+              "start": 0,
+              "username": "Brandygg2781391"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118941175533146446",
+        "in_reply_to_user_id": "1937830388434628608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118733049051680863",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Brandygg2781391 因为她我们东北又被黑了一回🥲本来就差"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T04:00:02.000Z",
+        "description": "爱打游戏的眼镜死宅妹",
+        "id": "1853286001197879296",
+        "is_identity_verified": false,
+        "location": "不线下 不接广   ",
+        "most_recent_tweet_id": "2118941432983793721",
+        "name": "我梦见你你梦见我",
+        "pinned_tweet_id": "2070166791368916997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853286001197879296/1779850606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080216994247536640/H7LbTFll_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41695,
+          "following_count": 249,
+          "like_count": 3543,
+          "listed_count": 141,
+          "media_count": 489,
+          "tweet_count": 6838
+        },
+        "url": "",
+        "username": "Rainydayovo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-25T11:09:13.000Z",
+        "description": "我是白兰地^-^我乱发的 不看屌不聊骚不约炮 专心经营自己的屌丝生活",
+        "id": "1937830388434628608",
+        "is_identity_verified": false,
+        "location": "非互关不闲聊不➕v",
+        "most_recent_tweet_id": "2118766583376220177",
+        "name": "Brandygg",
+        "pinned_tweet_id": "2058555574896496736",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1937830388434628608/1753803263",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1937830532748111873/-kDAsAam_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 135,
+          "following_count": 90,
+          "like_count": 6165,
+          "listed_count": 1,
+          "media_count": 164,
+          "tweet_count": 2562
+        },
+        "url": "",
+        "username": "Brandygg2781391",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

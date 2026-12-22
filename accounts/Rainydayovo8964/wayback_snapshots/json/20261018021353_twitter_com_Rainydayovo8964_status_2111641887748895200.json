@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1853286001197879296",
+    "conversation_id": "2111466189700690137",
+    "created_at": "2026-10-18T02:13:53.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T03:13:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111641887748895200"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1327637584332410882",
+          "start": 0,
+          "username": "LupeGar46570472"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111641887748895200",
+    "in_reply_to_user_id": "1327637584332410882",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111466189700690137",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LupeGar46570472 知己啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1853286001197879296",
+        "conversation_id": "2111466189700690137",
+        "created_at": "2026-10-18T02:13:53.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T03:13:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111641887748895200"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1327637584332410882",
+              "start": 0,
+              "username": "LupeGar46570472"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111641887748895200",
+        "in_reply_to_user_id": "1327637584332410882",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111466189700690137",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LupeGar46570472 知己啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1327637584332410882",
+        "conversation_id": "2111466189700690137",
+        "created_at": "2026-10-17T14:35:43.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T15:35:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111466189700690137"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111466189700690137",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 11190,
+          "like_count": 335,
+          "quote_count": 8,
+          "reply_count": 48,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "我好痛苦，我的恋爱观不正常，我喜欢被爱的人虐待，侮辱，强奸，这一切都能让我产生强烈的兴奋，前提是他爱我，一旦让我发现他不爱我了，我就极度痛苦，痛苦到我想把他囚禁起来，捆绑起来，当成所有物，一直到他喜欢我，我才会把控制权重新交到他手上。好病态的爱恋，我真怕说出来，大家都远离我。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T04:00:02.000Z",
+        "description": "爱打游戏的眼镜死宅妹",
+        "id": "1853286001197879296",
+        "is_identity_verified": false,
+        "location": "不线下 不接广   ",
+        "most_recent_tweet_id": "2111641887748895200",
+        "name": "我梦见你你梦见我",
+        "pinned_tweet_id": "2070166791368916997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853286001197879296/1779850606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080216994247536640/H7LbTFll_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41204,
+          "following_count": 246,
+          "like_count": 3455,
+          "listed_count": 142,
+          "media_count": 485,
+          "tweet_count": 6741
+        },
+        "url": "",
+        "username": "Rainydayovo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-14T15:40:57.000Z",
+        "description": "k6k8brat\n有🚪58/128/520\n前世今生@小宝呆呆^",
+        "id": "1327637584332410882",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111480030945763758",
+        "name": "呆呆^",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109869369530687488/LKn-QChu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71,
+          "following_count": 10,
+          "like_count": 0,
+          "listed_count": 1,
+          "media_count": 5,
+          "tweet_count": 16
+        },
+        "url": "",
+        "username": "LupeGar46570472",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

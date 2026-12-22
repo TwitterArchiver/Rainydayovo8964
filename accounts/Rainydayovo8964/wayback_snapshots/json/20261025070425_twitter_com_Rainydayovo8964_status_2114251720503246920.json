@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1853286001197879296",
+    "conversation_id": "2114241478189068496",
+    "created_at": "2026-10-25T07:04:25.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T08:04:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114251720503246920"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1838891995617705984",
+          "start": 0,
+          "username": "xixi22826"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114251720503246920",
+    "in_reply_to_user_id": "1838891995617705984",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114241478189068496",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xixi22826 我去！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2114241468290506752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdLaebbIAA4BlH.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2114241468709933056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdLaf_bEAAyJNp.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1853286001197879296",
+        "conversation_id": "2114241478189068496",
+        "created_at": "2026-10-25T07:04:25.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:04:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114251720503246920"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1838891995617705984",
+              "start": 0,
+              "username": "xixi22826"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114251720503246920",
+        "in_reply_to_user_id": "1838891995617705984",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114241478189068496",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xixi22826 我去！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114241468290506752",
+            "3_2114241468709933056"
+          ]
+        },
+        "author_id": "1838891995617705984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114241478189068496",
+        "created_at": "2026-10-25T06:23:43.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T07:23:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114241478189068496"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/39mJZJ6aVl",
+              "end": 44,
+              "expanded_url": "https://x.com/xixi22826/status/2114241478189068496/photo/1",
+              "media_key": "3_2114241468290506752",
+              "start": 21,
+              "url": "https://t.co/39mJZJ6aVl"
+            },
+            {
+              "display_url": "pic.x.com/39mJZJ6aVl",
+              "end": 44,
+              "expanded_url": "https://x.com/xixi22826/status/2114241478189068496/photo/1",
+              "media_key": "3_2114241468709933056",
+              "start": 21,
+              "url": "https://t.co/39mJZJ6aVl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114241478189068496",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114241468290506752"
+          },
+          {
+            "media_key": "3_2114241468709933056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 106,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "到底什么样的结局才配得上这一路的颠沛流离 https://t.co/39mJZJ6aVl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T04:00:02.000Z",
+        "description": "爱打游戏的眼镜死宅妹",
+        "id": "1853286001197879296",
+        "is_identity_verified": false,
+        "location": "不线下 不接广   ",
+        "most_recent_tweet_id": "2114251720503246920",
+        "name": "我梦见你你梦见我",
+        "pinned_tweet_id": "2070166791368916997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853286001197879296/1779850606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080216994247536640/H7LbTFll_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41508,
+          "following_count": 245,
+          "like_count": 3496,
+          "listed_count": 142,
+          "media_count": 488,
+          "tweet_count": 6805
+        },
+        "url": "",
+        "username": "Rainydayovo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-25T10:43:21.000Z",
+        "description": "不线下不 11 不卖原味",
+        "id": "1838891995617705984",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114244885352243552",
+        "name": "xixi",
+        "pinned_tweet_id": "2005678655297765504",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838891995617705984/1750344993",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1921875273806401536/PuLjttjj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6846,
+          "following_count": 135,
+          "like_count": 8812,
+          "listed_count": 22,
+          "media_count": 12,
+          "tweet_count": 6293
+        },
+        "url": "",
+        "username": "xixi22826",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

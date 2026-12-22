@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1853286001197879296",
+    "conversation_id": "2113890980139352224",
+    "created_at": "2026-10-24T14:10:18.000Z",
+    "display_text_range": [
+      10,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T15:10:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113996510421791040"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1981638112557318144",
+          "start": 0,
+          "username": "Youwo6cf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113996510421791040",
+    "in_reply_to_user_id": "1981638112557318144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113890980139352224",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Youwo6cf 其实还挺爽的 ..但是补牙那股骨灰味真的奇怪。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1853286001197879296",
+        "conversation_id": "2113890980139352224",
+        "created_at": "2026-10-24T14:10:18.000Z",
+        "display_text_range": [
+          10,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T15:10:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113996510421791040"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1981638112557318144",
+              "start": 0,
+              "username": "Youwo6cf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113996510421791040",
+        "in_reply_to_user_id": "1981638112557318144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113890980139352224",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Youwo6cf 其实还挺爽的 ..但是补牙那股骨灰味真的奇怪。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1981638112557318144",
+        "conversation_id": "2113890980139352224",
+        "created_at": "2026-10-24T07:10:58.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T08:10:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113890980139352224"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113890980139352224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2046,
+          "like_count": 43,
+          "quote_count": 0,
+          "reply_count": 24,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不知道为什么呀…我很喜欢去看牙医 很喜欢拔智齿打麻药，然后很喜欢因为一些伤口被包扎的感觉。喜欢打吊瓶。喜欢近视的感觉。喜欢牙套。然后我还觉得整完容鼻子上有那种调整绷带的样子也很莫名其妙的喜欢。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T04:00:02.000Z",
+        "description": "爱打游戏的眼镜死宅妹",
+        "id": "1853286001197879296",
+        "is_identity_verified": false,
+        "location": "不线下 不接广   ",
+        "most_recent_tweet_id": "2113996510421791040",
+        "name": "我梦见你你梦见我",
+        "pinned_tweet_id": "2070166791368916997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853286001197879296/1779850606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080216994247536640/H7LbTFll_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41407,
+          "following_count": 244,
+          "like_count": 3481,
+          "listed_count": 142,
+          "media_count": 487,
+          "tweet_count": 6786
+        },
+        "url": "",
+        "username": "Rainydayovo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-24T08:25:28.000Z",
+        "description": "无🚪我不要你们的钱 \n想关注我会关注的 不要再要互关了 因为我啥都发 你不看的话 可以去找发你爱看的东西的人 正常人都是朋友 私信我都会回复 评论我也都会看和尽量回复",
+        "id": "1981638112557318144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113996387067334985",
+        "name": "You",
+        "pinned_tweet_id": "2113678708808847527",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1981638112557318144/1792309452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113767631123779584/2-Hx7KUv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 886,
+          "following_count": 148,
+          "like_count": 4708,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 2093
+        },
+        "url": "",
+        "username": "Youwo6cf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

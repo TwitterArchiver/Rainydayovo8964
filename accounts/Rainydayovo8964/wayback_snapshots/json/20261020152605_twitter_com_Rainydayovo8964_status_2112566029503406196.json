@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1853286001197879296",
+    "conversation_id": "2112509291131506957",
+    "created_at": "2026-10-20T15:26:05.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T16:26:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112566029503406196"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1998947335213350912",
+          "start": 0,
+          "username": "mmtzjsj_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112566029503406196",
+    "in_reply_to_user_id": "1998947335213350912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112538379531452668",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mmtzjsj_ 队友队友"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1853286001197879296",
+        "conversation_id": "2112509291131506957",
+        "created_at": "2026-10-20T15:26:05.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T16:26:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112566029503406196"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1998947335213350912",
+              "start": 0,
+              "username": "mmtzjsj_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112566029503406196",
+        "in_reply_to_user_id": "1998947335213350912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112538379531452668",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mmtzjsj_ 队友队友"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1998947335213350912",
+        "conversation_id": "2112509291131506957",
+        "created_at": "2026-10-20T13:36:13.000Z",
+        "display_text_range": [
+          17,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:36:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112538379531452668"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1853286001197879296",
+              "start": 0,
+              "username": "Rainydayovo8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112538379531452668",
+        "in_reply_to_user_id": "1853286001197879296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 90,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112509291131506957",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rainydayovo8964 没结婚的叫某某夫，结了婚的叫队友…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-11-04T04:00:02.000Z",
+        "description": "爱打游戏的眼镜死宅妹",
+        "id": "1853286001197879296",
+        "is_identity_verified": false,
+        "location": "不线下 不接广   ",
+        "most_recent_tweet_id": "2112566029503406196",
+        "name": "我梦见你你梦见我",
+        "pinned_tweet_id": "2070166791368916997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1853286001197879296/1779850606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080216994247536640/H7LbTFll_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41289,
+          "following_count": 245,
+          "like_count": 3474,
+          "listed_count": 143,
+          "media_count": 486,
+          "tweet_count": 6764
+        },
+        "url": "",
+        "username": "Rainydayovo8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-11T02:46:10.000Z",
+        "description": "你听我在说什么，你不要猜我是谁｜匿名提问https://t.co/y17RhCfwGo",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mmtzjsj",
+                "end": 43,
+                "expanded_url": "https://ngl.link/mmtzjsj",
+                "start": 20,
+                "url": "https://t.co/y17RhCfwGo"
+              }
+            ]
+          }
+        },
+        "id": "1998947335213350912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112538379531452668",
+        "name": "猫猫头拯救世界",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1998947335213350912/1765699077",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009860936933502976/XAoS4tZ0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1281,
+          "following_count": 159,
+          "like_count": 1282,
+          "listed_count": 5,
+          "media_count": 160,
+          "tweet_count": 2103
+        },
+        "url": "",
+        "username": "mmtzjsj_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
